@@ -1,8 +1,10 @@
 ## intimacy-vs-friendship-balancer
 
+**Status:** this repository contains only a written specification, [PROMPT_SPEC.md](PROMPT_SPEC.md), for a single web page with a grid for weighing friendships against intimacy. No app code has been written yet; the spec is meant to be handed to an AI model to generate the code.
+
 ### Overview
 
-The "Intimacy vs. Friendship Balancer" is a web tool designed to help users visually allocate their values between deep, meaningful friendships and sexually satisfying experiences. By interacting with a grid, users can explore how they prioritize these aspects of their lives.
+The "Intimacy vs. Friendship Balancer" is a planned web tool designed to help users visually allocate their values between deep, meaningful friendships and sexually satisfying experiences. By interacting with a grid, users can explore how they prioritize these aspects of their lives.
 
 ### Goal
 
